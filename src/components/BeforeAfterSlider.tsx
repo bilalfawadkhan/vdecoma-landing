@@ -103,7 +103,7 @@ export default function BeforeAfterSlider({
   return (
     <div
       ref={containerRef}
-      className="absolute inset-0 cursor-ew-resize select-none"
+      className="absolute inset-0 cursor-ew-resize select-none touch-pan-y"
       onMouseDown={onMouseDown}
       onTouchStart={onTouchStart}
       onTouchMove={onTouchMove}
